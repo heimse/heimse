@@ -14,11 +14,6 @@ Full Stack Developer based in Warsaw. I build web platforms and online stores fo
 **Auth & payments:** OAuth 2.0 / OpenID Connect, Keycloak, NextAuth, JWT, payment provider integrations<br>
 **Cloud & DevOps:** AWS (EC2, S3, Lambda, CloudFront), Docker, Nginx, GitHub Actions
 
-## Projects
-- **[arbis](https://github.com/heimse/arbis)**: browser-based 2D/3D floor plan editor (Next.js, React Three Fiber, Prisma, NextAuth)
-- **[lexa_vocab_bot](https://github.com/heimse/lexa_vocab_bot)**: AI vocabulary trainer, Telegram bot + web client (Express, Prisma, PostgreSQL, OpenAI)
-- **[rostov-travel](https://github.com/heimse/rostov-travel)**: React Native travel app built at a hackathon
-
 Most of my commercial work is under NDA, so it isn't public here.
 
 ## Contact
